@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>1/16（六）函館、成田、佐倉｜北海道與成田冬季旅行</title>
 <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+<link rel="stylesheet" href="../map.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+<script defer src="../japan.js"></script>
+<script defer src="../places.js"></script>
+<script defer src="../map.js"></script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -17,7 +23,7 @@
 </nav></div></header>
 <main>
 <header class="wrap day-head"><p class="kicker">1/16（六）・Day 5</p><h1>佐倉自由散步、成田市區</h1>
-<nav class="jumps" aria-label="本頁導覽"><a class="pill" href="#schedule">時間表</a><a class="pill" href="#meals">餐飲規劃</a><a class="pill" href="#places">景點照片</a><a class="pill" href="#food-guide">餐飲照片</a></nav></header>
+<nav class="jumps" aria-label="本頁導覽"><a class="pill map-jump" href="#map">景點地圖</a><a class="pill" href="#schedule">時間表</a><a class="pill" href="#meals">餐飲規劃</a><a class="pill" href="#places">景點照片</a><a class="pill" href="#food-guide">餐飲照片</a></nav></header>
 <figure class="wrap day-photo"><img src="https://maruchiba.jp/lsc/api/photo/?src=5037" alt="ひよどり坂・武士竹林古道" referrerpolicy="no-referrer"><figcaption>ひよどり坂・武士竹林古道 · <a class="source" href="https://maruchiba.jp/photo/detail_5037.html">照片：千葉縣官方觀光網站</a></figcaption></figure>
 <div class="wrap daybody">
 <section id="schedule" class="panel"><h2>時間表</h2>
@@ -51,27 +57,34 @@
 <p>鰻魚飯候選：<a href="https://www.kawatoyonishiguchikan.com/menu/">川豊西口館官方菜單</a>（JR 成田站西口附近）。出發前確認週六晚間營業及最後點餐時間；若較累或打烊，改選市區其他餐廳或飯店 FamilyMart。</p>
 </section>
 </div>
+<section class="wrap trip-map" id="map" data-day="16" aria-labelledby="map-heading">
+  <div class="map-heading">
+    <h2 id="map-heading">當日景點地圖</h2>
+    <a class="map-overview" href="../index.html#map">全程地圖</a>
+  </div>
+  <noscript>請啟用 JavaScript 查看互動地圖。</noscript>
+</section>
 <section class="wrap guide-section" id="places"><h2>景點照片與連結</h2><p>佐倉景點僅為候選，依時間、天候及體力挑選一至兩處。</p>
 <div class="guide-grid">
 <article class="guide-card">
 <a href="https://maruchiba.jp/photo/detail_5037.html" aria-label="查看佐倉ひよどり坂竹林照片來源"><img loading="lazy" alt="佐倉ひよどり坂竹林" src="https://maruchiba.jp/lsc/api/photo/?src=5037" referrerpolicy="no-referrer"></a>
-<div class="guide-copy"><h3><a href="https://www.city.sakura.lg.jp/tourism/2/16434.html">ひよどり坂（武士竹林古道）</a></h3><p>武家屋敷旁的竹林步道，適合短時間散步拍照。</p><a class="photo-source" href="https://maruchiba.jp/photo/detail_5037.html">照片：千葉縣官方觀光網站</a></div>
+<div class="guide-copy"><h3><a href="https://www.city.sakura.lg.jp/tourism/2/16434.html">ひよどり坂（武士竹林古道）</a></h3><p>武家屋敷旁的竹林步道，適合短時間散步拍照。</p><a class="photo-source" href="https://maruchiba.jp/photo/detail_5037.html">照片：千葉縣官方觀光網站</a><a class="show-place" href="#map" data-place="bamboo">在地圖上查看</a></div>
 </article>
 <article class="guide-card">
 <a href="https://maruchiba.jp/photo/detail_5036.html" aria-label="查看佐倉武家屋敷茅草屋頂照片來源"><img loading="lazy" alt="佐倉武家屋敷茅草屋頂" src="https://maruchiba.jp/lsc/api/photo/?src=5036" referrerpolicy="no-referrer"></a>
-<div class="guide-copy"><h3><a href="https://www.city.sakura.lg.jp/tourism/2/13039.html">佐倉武家屋敷</a></h3><p>江戶時代武士住宅，依入場時間自由選擇。</p><a class="photo-source" href="https://maruchiba.jp/photo/detail_5036.html">照片：千葉縣官方觀光網站</a></div>
+<div class="guide-copy"><h3><a href="https://www.city.sakura.lg.jp/tourism/2/13039.html">佐倉武家屋敷</a></h3><p>江戶時代武士住宅，依入場時間自由選擇。</p><a class="photo-source" href="https://maruchiba.jp/photo/detail_5036.html">照片：千葉縣官方觀光網站</a><a class="show-place" href="#map" data-place="samurai">在地圖上查看</a></div>
 </article>
 <article class="guide-card">
 <a href="https://www.city.sakura.lg.jp/tourism/2/13043.html" aria-label="查看佐倉順天堂紀念館外觀與展品照片來源"><img loading="lazy" alt="佐倉順天堂紀念館外觀與展品" src="https://www.city.sakura.lg.jp/material/images/group/61/jyuntendo_r.jpg" referrerpolicy="no-referrer"></a>
-<div class="guide-copy"><h3><a href="https://www.city.sakura.lg.jp/tourism/2/13043.html">佐倉順天堂紀念館</a></h3><p>幕末蘭醫學塾兼診療所，展示早期醫學書籍、醫療器具。</p><a class="photo-source" href="https://www.city.sakura.lg.jp/tourism/2/13043.html">照片：佐倉市官方網站</a></div>
+<div class="guide-copy"><h3><a href="https://www.city.sakura.lg.jp/tourism/2/13043.html">佐倉順天堂紀念館</a></h3><p>幕末蘭醫學塾兼診療所，展示早期醫學書籍、醫療器具。</p><a class="photo-source" href="https://www.city.sakura.lg.jp/tourism/2/13043.html">照片：佐倉市官方網站</a><a class="show-place" href="#map" data-place="hospital">在地圖上查看</a></div>
 </article>
 <article class="guide-card">
 <a href="https://maruchiba.jp/spot/detail_10133.html" aria-label="查看舊堀田邸玄關照片來源"><img loading="lazy" alt="舊堀田邸玄關" src="https://maruchiba.jp/lsc/upfile/spot/0001/0133/10133_1_l.jpg" referrerpolicy="no-referrer"></a>
-<div class="guide-copy"><h3><a href="https://www.city.sakura.lg.jp/tourism/2/13040.html">舊堀田邸（さくら庭園）</a></h3><p>末代佐倉藩主的明治時期邸宅與日式庭園。</p><a class="photo-source" href="https://maruchiba.jp/spot/detail_10133.html">照片：千葉縣官方觀光網站</a></div>
+<div class="guide-copy"><h3><a href="https://www.city.sakura.lg.jp/tourism/2/13040.html">舊堀田邸（さくら庭園）</a></h3><p>末代佐倉藩主的明治時期邸宅與日式庭園。</p><a class="photo-source" href="https://maruchiba.jp/spot/detail_10133.html">照片：千葉縣官方觀光網站</a><a class="show-place" href="#map" data-place="hotta">在地圖上查看</a></div>
 </article>
 <article class="guide-card">
 <a href="https://www.nrtk.jp/mypage/00156.html" aria-label="查看成田山新勝寺照片來源"><img loading="lazy" alt="成田山新勝寺" src="../images/temple.jpg" referrerpolicy="no-referrer"></a>
-<div class="guide-copy"><h3><a href="https://www.nrtk.jp/mypage/00156.html">成田山新勝寺與表參道</a></h3><p>傍晚返回成田市區，視商家營業時間散步、採買及用餐。</p><a class="photo-source" href="https://www.nrtk.jp/mypage/00156.html">照片：成田市觀光協會</a></div>
+<div class="guide-copy"><h3><a href="https://www.nrtk.jp/mypage/00156.html">成田山新勝寺與表參道</a></h3><p>傍晚返回成田市區，視商家營業時間散步、採買及用餐。</p><a class="photo-source" href="https://www.nrtk.jp/mypage/00156.html">照片：成田市觀光協會</a><a class="show-place" href="#map" data-place="temple">在地圖上查看</a></div>
 </article>
 </div></section>
 <section class="wrap guide-section" id="food-guide"><h2>餐飲照片與連結</h2>

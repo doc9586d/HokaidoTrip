@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>1/17（日）–1/18（一）酒酒井 Outlet、天然溫泉、返台｜北海道與成田冬季旅行</title>
 <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+<link rel="stylesheet" href="../map.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+<script defer src="../japan.js"></script>
+<script defer src="../places.js"></script>
+<script defer src="../map.js"></script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -17,7 +23,7 @@
 </nav></div></header>
 <main>
 <header class="wrap day-head"><p class="kicker">1/17（日）–1/18（一）・Day 6</p><h1>Outlet、天然溫泉、返台</h1>
-<nav class="jumps" aria-label="本頁導覽"><a class="pill" href="#schedule">時間表</a><a class="pill" href="#meals">餐飲規劃</a><a class="pill" href="#places">景點照片</a><a class="pill" href="#food-guide">餐飲照片</a></nav></header>
+<nav class="jumps" aria-label="本頁導覽"><a class="pill map-jump" href="#map">景點地圖</a><a class="pill" href="#schedule">時間表</a><a class="pill" href="#meals">餐飲規劃</a><a class="pill" href="#places">景點照片</a><a class="pill" href="#food-guide">餐飲照片</a></nav></header>
 <figure class="wrap day-photo"><img src="https://www.yurakirari.com/yura/shisui/shisui_img/gallery/ph05.png" alt="酒々井温泉 湯楽の里・展望露天風呂" referrerpolicy="no-referrer"><figcaption>酒々井温泉 湯楽の里・展望露天風呂 · <a class="source" href="https://www.yurakirari.com/yura/shisui/shisui_gallery.html">照片：溫泉官方網站</a></figcaption></figure>
 <div class="wrap daybody">
 <section id="schedule" class="panel"><h2>時間表</h2>
@@ -49,15 +55,22 @@
 <p><a href="https://www.yurakirari.com/yura/shisui/shisui_food.html">溫泉館內餐廳菜單</a>。早餐價格與餐廳營業時間出發前確認，預留步行返回 Outlet 巴士站及候車時間；若時間不足，改在機場用餐。</p>
 </section>
 </div>
+<section class="wrap trip-map" id="map" data-day="17" aria-labelledby="map-heading">
+  <div class="map-heading">
+    <h2 id="map-heading">當日景點地圖</h2>
+    <a class="map-overview" href="../index.html#map">全程地圖</a>
+  </div>
+  <noscript>請啟用 JavaScript 查看互動地圖。</noscript>
+</section>
 <section class="wrap guide-section" id="places"><h2>景點照片與連結</h2>
 <div class="guide-grid">
 <article class="guide-card">
 <a href="https://www.premiumoutlets.co.jp/shisui/" aria-label="查看酒酒井 Outlet 戶外購物街照片來源"><img loading="lazy" alt="酒酒井 Outlet 戶外購物街" src="https://www.premiumoutlets.co.jp/_assets_rev03/images/page/center/shisui/img_photo01.jpg" referrerpolicy="no-referrer"></a>
-<div class="guide-copy"><h3><a href="https://www.premiumoutlets.co.jp/shisui/">酒酒井 Premium Outlets</a></h3><p>自由購物、午餐，依購物進度決定泡湯時間。</p><a class="photo-source" href="https://www.premiumoutlets.co.jp/shisui/">照片：Outlet 官方網站</a></div>
+<div class="guide-copy"><h3><a href="https://www.premiumoutlets.co.jp/shisui/">酒酒井 Premium Outlets</a></h3><p>自由購物、午餐，依購物進度決定泡湯時間。</p><a class="photo-source" href="https://www.premiumoutlets.co.jp/shisui/">照片：Outlet 官方網站</a><a class="show-place" href="#map" data-place="outlet">在地圖上查看</a></div>
 </article>
 <article class="guide-card">
 <a href="https://www.yurakirari.com/yura/shisui/shisui_gallery.html" aria-label="查看湯樂之里天然露天風呂照片來源"><img loading="lazy" alt="湯樂之里天然露天風呂" src="https://www.yurakirari.com/yura/shisui/shisui_img/gallery/ph05.png" referrerpolicy="no-referrer"></a>
-<div class="guide-copy"><h3><a href="https://www.yurakirari.com/yura/shisui/">酒々井温泉 湯楽の里</a></h3><p>距 Outlet 步行約 10–15 分鐘，可泡天然溫泉、碳酸泉、桑拿及休息。</p><a class="photo-source" href="https://www.yurakirari.com/yura/shisui/shisui_gallery.html">照片：溫泉官方相簿</a></div>
+<div class="guide-copy"><h3><a href="https://www.yurakirari.com/yura/shisui/">酒々井温泉 湯楽の里</a></h3><p>距 Outlet 步行約 10–15 分鐘，可泡天然溫泉、碳酸泉、桑拿及休息。</p><a class="photo-source" href="https://www.yurakirari.com/yura/shisui/shisui_gallery.html">照片：溫泉官方相簿</a><a class="show-place" href="#map" data-place="onsen">在地圖上查看</a></div>
 </article>
 </div></section>
 <section class="wrap guide-section" id="food-guide"><h2>餐飲照片與連結</h2>

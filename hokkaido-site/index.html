@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>行程總覽｜北海道與成田冬季旅行</title>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+<link rel="stylesheet" href="map.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+<script defer src="japan.js"></script>
+<script defer src="places.js"></script>
+<script defer src="map.js"></script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -22,7 +28,10 @@
 <p class="kicker">2027 年 1 月 12–18 日</p>
 <h1>北海道<br>與成田冬季旅行</h1>
 <p class="hero-route">小樽・札幌・旭川與美瑛・函館・佐倉・成田・酒酒井</p>
-<a class="hero-action" href="#itinerary">查看每日行程</a>
+<div class="hero-actions">
+  <a class="hero-action" href="#itinerary">查看每日行程</a>
+  <a class="hero-action map-link" href="#map">景點地圖</a>
+</div>
 <small>封面照片 · <a href="https://www.hakodate.travel/en/">函館官方觀光網站</a></small>
 </div></section>
 <section class="wrap section" id="itinerary"><h2>每日行程</h2><p>旅行日期：2027/1/12–1/18，兩人輕裝旅行，不帶行李箱。以下時間皆為日本當地時間，交通及景點時間暫定。</p>
@@ -38,6 +47,13 @@
 <div><span class="date">1/16（六）</span><h3>佐倉、成田市區</h3><p>先到飯店、佐倉自由觀光、成田鰻魚飯</p></div></a>
 <a class="card" href="pages/jan-17.html"><img src="https://www.yurakirari.com/yura/shisui/shisui_img/gallery/ph05.png" alt="酒酒井溫泉露天風呂" loading="lazy" referrerpolicy="no-referrer">
 <div><span class="date">1/17（日）–1/18（一）</span><h3>Outlet、天然溫泉、返台</h3><p>酒酒井 Outlet、湯樂之里、夜間航班</p></div></a></div></section>
+<section class="wrap trip-map" id="map" data-day="all" aria-labelledby="map-heading">
+  <div class="map-heading">
+    <h2 id="map-heading">景點地圖</h2>
+    <select class="map-day" aria-label="依日期查看景點"><option value="all">全程・北海道與千葉</option></select>
+  </div>
+  <noscript>請啟用 JavaScript 查看互動地圖。</noscript>
+</section>
 <section class="wrap section travel" id="travel"><h2>航班與住宿</h2>
 <div class="info">
 <section class="panel"><h3>四段航班</h3><ul class="flight-list">

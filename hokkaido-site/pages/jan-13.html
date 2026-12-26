@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>1/13（三）旭川、美瑛一日遊｜北海道與成田冬季旅行</title>
 <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+<link rel="stylesheet" href="../map.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+<script defer src="../japan.js"></script>
+<script defer src="../places.js"></script>
+<script defer src="../map.js"></script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -17,7 +23,7 @@
 </nav></div></header>
 <main>
 <header class="wrap day-head"><p class="kicker">1/13（三）旭川、美瑛一日遊</p><h1></h1>
-<nav class="jumps" aria-label="本頁導覽"><a class="pill" href="#schedule">時間表</a><a class="pill" href="#meals">餐飲規劃</a><a class="pill" href="#places">景點照片</a><a class="pill" href="#food-guide">餐飲照片</a></nav></header>
+<nav class="jumps" aria-label="本頁導覽"><a class="pill map-jump" href="#map">景點地圖</a><a class="pill" href="#schedule">時間表</a><a class="pill" href="#meals">餐飲規劃</a><a class="pill" href="#places">景點照片</a><a class="pill" href="#food-guide">餐飲照片</a></nav></header>
 <figure class="wrap day-photo"><img src="../images/penguin.jpg" alt="旭山動物園企鵝散步"><figcaption>旭山動物園企鵝散步 · <a class="source" href="https://allabout-japan.com/zh-cn/article/11388/">照片來源</a></figcaption></figure>
 <div class="wrap daybody">
 <section id="schedule" class="panel"><h2>時間表</h2>
@@ -80,18 +86,25 @@
 
 </section>
 </div>
+<section class="wrap trip-map" id="map" data-day="13" aria-labelledby="map-heading">
+  <div class="map-heading">
+    <h2 id="map-heading">當日景點地圖</h2>
+    <a class="map-overview" href="../index.html#map">全程地圖</a>
+  </div>
+  <noscript>請啟用 JavaScript 查看互動地圖。</noscript>
+</section>
 <section class="wrap guide-section" id="places"><h2>景點照片與連結</h2>
 <div class="guide-grid"><article class="guide-card">
 <img loading="lazy" alt="美瑛白鬚瀑布" src="../images/biei.jpg">
-<div class="guide-copy"><h3><a href="https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls">美瑛白鬚瀑布</a></h3><p>從橋上欣賞冬季瀑布。</p><a class="photo-source" href="https://en.my10.jp/spot/shirahige-waterfall.php">照片：MY10</a></div>
+<div class="guide-copy"><h3><a href="https://www.biei-hokkaido.jp/ja/facility/shirahige-waterfalls">美瑛白鬚瀑布</a></h3><p>從橋上欣賞冬季瀑布。</p><a class="photo-source" href="https://en.my10.jp/spot/shirahige-waterfall.php">照片：MY10</a><a class="show-place" href="#map" data-place="falls">在地圖上查看</a></div>
 </article>
 <article class="guide-card">
 <img loading="lazy" alt="札幌電視塔與大通公園" src="../images/tv.jpg">
-<div class="guide-copy"><h3><a href="https://www.tv-tower.co.jp/">札幌電視塔與大通公園</a></h3><p>一日團回札幌後，視時間安排。</p><a class="photo-source" href="https://hokkaido-en.mytabi.net/sapporo-tv-tower.php">照片：MY10</a></div>
+<div class="guide-copy"><h3><a href="https://www.tv-tower.co.jp/">札幌電視塔與大通公園</a></h3><p>一日團回札幌後，視時間安排。</p><a class="photo-source" href="https://hokkaido-en.mytabi.net/sapporo-tv-tower.php">照片：MY10</a><a class="show-place" href="#map" data-place="tower">在地圖上查看</a></div>
 </article>
 <article class="guide-card">
 
-<div class="guide-copy"><h3><a href="https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/">旭山動物園</a></h3><p>園方官網有開園與冬季活動資訊。</p></div>
+<div class="guide-copy"><h3><a href="https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/">旭山動物園</a></h3><p>園方官網有開園與冬季活動資訊。</p><a class="show-place" href="#map" data-place="zoo">在地圖上查看</a></div>
 </article></div></section>
 <section class="wrap guide-section" id="food-guide"><h2>餐飲照片與連結</h2>
 <div class="guide-grid"><article class="guide-card">
